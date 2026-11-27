@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">HelloMT</string>
+    <string name="tagline">Master English from A1 to C2</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_quests">Quests</string>
+    <string name="nav_leagues">Leagues</string>
+    <string name="nav_profile">Profile</string>
+    <string name="placement_start_cta">Start 10-Question Placement Quiz</string>
+    <string name="placement_skip_cta">Start from Beginner (A1)</string>
+    <string name="permission_mic_rationale">Microphone access lets HelloMT score your spoken pronunciation in real time.</string>
+    <string name="speech_unavailable_notice">On-device speech recognition is unavailable here. Use "Can\'t speak now" or practice aloud with the model audio.</string>
+</resources>

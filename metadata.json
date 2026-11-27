@@ -1,0 +1,6 @@
+{
+  "name": "HelloMT",
+  "description": "Gamified CEFR A1-C2 English learning app with zig-zag path, hearts & gems economy, daily quests, weekly leagues, SM-2 flashcards, mini-stories, and speech recognition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
