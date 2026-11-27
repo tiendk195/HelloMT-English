@@ -46,8 +46,10 @@ jobs:
         with:
           gradle-version: 9.3.1
 
-      - name: Cài Android SDK
-        uses: android-actions/setup-android@v3
+      # Runner ubuntu-latest đã có sẵn Android SDK (ANDROID_HOME).
+      # Chỉ cần chấp nhận license, AGP sẽ tự tải platform/build-tools còn thiếu (vd: android-36.1).
+      - name: Chấp nhận Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
       # app/build.gradle.kts tham chiếu ${rootDir}/debug.keystore (file này bị .gitignore)
       - name: Tạo debug.keystore
